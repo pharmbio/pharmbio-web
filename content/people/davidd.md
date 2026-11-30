@@ -1,5 +1,5 @@
 +++
-email = "DDevenfors@gmail.com, David.Devenfors.4860@student.uu.se"
+email = "DDevenfors@gmail.com"
 firstname = "David"
 initials = ""
 job_title = "Master student"

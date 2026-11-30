@@ -1,5 +1,5 @@
 +++
-email = "malin.jarvius@farmbio.uu.se"
+email = "malin.jarvius@uu.se"
 weight = -50
 firstname = "Malin"
 initials = ""

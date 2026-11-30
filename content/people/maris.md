@@ -1,6 +1,6 @@
 +++
 date = "2016-09-23T16:59:52+02:00"
-email = "maris.lapins@farmbio.uu.se"
+email = "maris.lapins@uu.se"
 firstname = "Maris"
 initials = ""
 job_title = "Lecturer"

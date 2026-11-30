@@ -1,6 +1,6 @@
 +++ 
 date = "2023-01-13T13:00:00+02:00" 
-email = "patrick.hennig@farmbio.uu.se" 
+email = "patrick.hennig@uu.se" 
 weight = 1 
 firstname = "Patrick" 
 initials = "" 

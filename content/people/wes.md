@@ -2,7 +2,7 @@
 title = "wes"
 nickname = "wes"
 date = "2016-09-23T16:59:18+02:00"
-email = "wesley.schaal@farmbio.uu.se"
+email = "wesley.schaal@uu.se"
 firstname = "Wesley"
 initials = ""
 lastname = "Schaal"
